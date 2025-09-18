@@ -1,0 +1,14 @@
+C:\Users\HP\Desktop\رواد مصر .NET\Week 11\Session 2\MiniProjectExamSolution\MiniProjectExam\obj\Debug\net8.0\MiniProjectExam.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\رواد مصر .NET\Week 11\Session 2\MiniProjectExamSolution\MiniProjectExam\obj\Debug\net8.0\MiniProjectExam.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\رواد مصر .NET\Week 11\Session 2\MiniProjectExamSolution\MiniProjectExam\obj\Debug\net8.0\MiniProjectExam.AssemblyInfo.cs
+C:\Users\HP\Desktop\رواد مصر .NET\Week 11\Session 2\MiniProjectExamSolution\MiniProjectExam\obj\Debug\net8.0\MiniProjectExam.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\رواد مصر .NET\Week 11\Session 2\MiniProjectExamSolution\MiniProjectExam\bin\Debug\net8.0\MiniProjectExam.exe
+C:\Users\HP\Desktop\رواد مصر .NET\Week 11\Session 2\MiniProjectExamSolution\MiniProjectExam\bin\Debug\net8.0\MiniProjectExam.deps.json
+C:\Users\HP\Desktop\رواد مصر .NET\Week 11\Session 2\MiniProjectExamSolution\MiniProjectExam\bin\Debug\net8.0\MiniProjectExam.runtimeconfig.json
+C:\Users\HP\Desktop\رواد مصر .NET\Week 11\Session 2\MiniProjectExamSolution\MiniProjectExam\bin\Debug\net8.0\MiniProjectExam.dll
+C:\Users\HP\Desktop\رواد مصر .NET\Week 11\Session 2\MiniProjectExamSolution\MiniProjectExam\bin\Debug\net8.0\MiniProjectExam.pdb
+C:\Users\HP\Desktop\رواد مصر .NET\Week 11\Session 2\MiniProjectExamSolution\MiniProjectExam\obj\Debug\net8.0\MiniProjectExam.dll
+C:\Users\HP\Desktop\رواد مصر .NET\Week 11\Session 2\MiniProjectExamSolution\MiniProjectExam\obj\Debug\net8.0\refint\MiniProjectExam.dll
+C:\Users\HP\Desktop\رواد مصر .NET\Week 11\Session 2\MiniProjectExamSolution\MiniProjectExam\obj\Debug\net8.0\MiniProjectExam.pdb
+C:\Users\HP\Desktop\رواد مصر .NET\Week 11\Session 2\MiniProjectExamSolution\MiniProjectExam\obj\Debug\net8.0\MiniProjectExam.genruntimeconfig.cache
+C:\Users\HP\Desktop\رواد مصر .NET\Week 11\Session 2\MiniProjectExamSolution\MiniProjectExam\obj\Debug\net8.0\ref\MiniProjectExam.dll
